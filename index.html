@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ankoor Hospital — Compassionate Paediatric Care, Vesu, Surat</title>
+<meta name="description" content="Ankoor Hospital is an ISO 9001:2015 certified paediatric multispeciality hospital in Vesu, Surat — led by Dr. Mukesh Jain (Child Specialist & Neonatologist) offering NICU, PICU, vaccination, paediatric surgery and dental care." />
+<meta property="og:title" content="Ankoor Hospital — Paediatric Multispeciality Care" />
+<meta property="og:description" content="ISO 9001:2015 certified paediatric care in Vesu, Surat. Led by Dr. Mukesh Jain & Dr. Shalu Jain." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    /* Ultra-Premium, High-Contrast Light Palette */
+    --bg: #faf9f6;
+    --bg-2: #f2f0ea;
+    --ink: #111111; /* Near-black for razor-sharp headings */
+    --ink-soft: #3a3a3a; /* Deep charcoal for highly legible body text */
+    --muted: #6e6b66;
+    --line: #e3dfd5;
+    --primary: #3b5242; /* Deep, rich forest/sage green */
+    --primary-soft: #8ba391;
+    --blush: #f2d5ce;
+    --sage: #a1b8a1;
+    --gold: #b38c44; /* Rich, grounded gold */
+    --cream: #ffffff;
+    --radius: 18px;
+    --shadow: 0 24px 48px -12px rgba(17, 17, 17, 0.08);
+    --shadow-hover: 0 32px 64px -12px rgba(17, 17, 17, 0.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink-soft);font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  
+  /* Crisp, high-contrast headings */
+  h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:-0.02em;color:var(--ink)}
+  h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:1.05;font-weight:500}
+  h2{font-size:clamp(2.2rem,4vw,3.8rem);line-height:1.1;margin-bottom:1rem}
+  h3{font-size:1.6rem;line-height:1.2}
+  p{color:var(--ink-soft);font-size:1.05rem}
+  a{color:inherit;text-decoration:none;transition:all .3s ease}
+  img{display:block;max-width:100%;height:auto}
+  .container{max-width:1240px;margin:0 auto;padding:0 28px}
+  
+  .eyebrow{font-family:'Inter',sans-serif;font-size:.75rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:12px;margin-bottom:1.4rem}
+  .eyebrow::before{content:"";width:32px;height:1px;background:var(--gold);display:inline-block}
+
+  /* Top bar */
+  .topbar{background:var(--bg-2);color:var(--ink-soft);font-size:.78rem;font-weight:500;letter-spacing:.06em;border-bottom:1px solid var(--line)}
+  .topbar .inner{display:flex;justify-content:space-between;align-items:center;padding:12px 28px;max-width:1240px;margin:0 auto;flex-wrap:wrap;gap:10px}
+  .topbar span{opacity:.95}
+  .topbar .dot{display:inline-block;width:6px;height:6px;background:var(--primary);border-radius:50%;margin-right:8px;animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:1;transform:scale(1.4)}}
+  .iso-badge{display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid var(--gold);padding:4px 12px;border-radius:999px;color:var(--gold);font-size:.72rem;font-weight:600;letter-spacing:.1em}
+
+  /* Nav */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid rgba(227,223,213,.6)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:20px 28px;max-width:1240px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand-mark{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--primary-soft));display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 8px 24px -8px rgba(59,82,66,.5)}
+  .brand-logo{height:78px;width:auto;display:block}
+  footer .brand-logo{height:62px}
+  .brand-name{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
+  .brand-sub{font-size:.65rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+  nav ul{display:flex;gap:40px;list-style:none}
+  nav a{font-size:.9rem;font-weight:500;letter-spacing:.04em;color:var(--ink-soft);position:relative;padding:6px 0}
+  nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--primary);transition:width .4s cubic-bezier(0.16, 1, 0.3, 1)}
+  nav a:hover{color:var(--ink)}
+  nav a:hover::after{width:100%}
+  .nav-cta{padding:12px 28px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:var(--cream);color:var(--ink);box-shadow:var(--shadow)}
+  .nav-cta:hover{background:var(--ink);color:var(--cream);border-color:var(--ink);transform:translateY(-1px);box-shadow:var(--shadow-hover)}
+  .menu-btn{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--ink)}
+  @media(max-width:880px){nav ul,.nav-cta{display:none}.menu-btn{display:block}}
+
+  /* Hero */
+  .hero{position:relative;padding:110px 0 130px;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+  @media(max-width:980px){.hero-grid{grid-template-columns:1fr;gap:60px}}
+  .hero h1 em{font-style:italic;color:var(--primary);font-weight:400}
+  .hero p.lead{margin-top:2rem;font-size:1.2rem;max-width:540px;color:var(--ink-soft)}
+  .hero-ctas{margin-top:3rem;display:flex;gap:20px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:12px;padding:18px 36px;border-radius:999px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;transition:all .4s cubic-bezier(0.16, 1, 0.3, 1);cursor:pointer;border:none;font-family:inherit}
+  .btn-primary{background:var(--ink);color:var(--cream);box-shadow:0 12px 24px -10px rgba(17,17,17,.4)}
+  .btn-primary:hover{background:var(--primary);transform:translateY(-2px);box-shadow:0 18px 30px -12px rgba(59,82,66,.6)}
+  .btn-ghost{background:var(--cream);color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow)}
+  .btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+  .btn .arrow{transition:transform .35s ease}
+  .btn:hover .arrow{transform:translateX(6px)}
+  .hero-meta{margin-top:4.5rem;display:flex;gap:50px;flex-wrap:wrap;padding-top:2.5rem;border-top:1px solid var(--line)}
+  .hero-meta div span{display:block;font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:500;color:var(--primary);line-height:1}
+  .hero-meta div small{font-size:.75rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:10px;display:block}
+  .hero-visual{position:relative;height:680px;background:var(--bg-2);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .hero-img{position:absolute;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .hero-img.main{position:relative;top:auto;right:auto;width:100%;height:100%}
+  .hero-img.main img{width:100%;height:100%;object-fit:contain}
+  .hero-badge{position:absolute;top:20%;left:-20px;background:rgba(255,255,255,.95);backdrop-filter:blur(16px);padding:22px 28px;border-radius:18px;box-shadow:var(--shadow-hover);display:flex;align-items:center;gap:18px;animation:float 7s ease-in-out infinite;border:1px solid var(--line)}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .hero-badge .dot{width:12px;height:12px;background:var(--sage);border-radius:50%}
+  .hero-badge small{font-size:.75rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .hero-badge b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.3rem;display:block;margin-top:2px;color:var(--ink)}
+  .orb{position:absolute;border-radius:50%;filter:blur(120px);opacity:.5;pointer-events:none;z-index:-1}
+  .orb-1{width:450px;height:450px;background:var(--blush);top:-100px;right:-100px}
+  .orb-2{width:500px;height:500px;background:#e1e8e2;bottom:-200px;left:-150px}
+
+  /* Marquee */
+  .marquee{background:var(--cream);border-block:1px solid var(--line);overflow:hidden;padding:30px 0}
+  .marquee-track{display:flex;gap:120px;animation:scroll 45s linear infinite;white-space:nowrap}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .marquee span{font-family:'Cormorant Garamond',serif;font-weight:500;font-style:italic;font-size:1.6rem;color:var(--ink);display:inline-flex;align-items:center;gap:120px}
+  .marquee span::after{content:"❋";color:var(--primary-soft);font-style:normal;margin-left:120px}
+
+  /* Section */
+  section{padding:150px 0;position:relative}
+  .section-head{max-width:780px;margin:0 auto 90px;text-align:center}
+  .section-head p{margin-top:1.4rem;font-size:1.15rem;color:var(--ink-soft)}
+
+  /* About */
+  .about{background:var(--bg-2)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}
+  @media(max-width:980px){.about-grid{grid-template-columns:1fr}}
+  .about-img{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .about-img img{width:100%;height:640px;object-fit:cover}
+  .about-quote{position:absolute;bottom:30px;left:30px;right:30px;background:rgba(255,255,255,.95);backdrop-filter:blur(16px);padding:30px 36px;border-radius:16px;font-family:'Cormorant Garamond',serif;font-weight:500;font-style:italic;font-size:1.35rem;color:var(--ink);border-left:4px solid var(--primary);box-shadow:var(--shadow-hover)}
+  .about-values{margin-top:3.2rem;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .value{padding:28px;background:var(--cream);border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .value b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.4rem;display:block;margin-bottom:10px;color:var(--primary)}
+  .value small{font-size:.95rem;color:var(--ink-soft);line-height:1.6}
+
+  /* Doctors */
+  .doctors{background:var(--cream)}
+  .doctors-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;margin-bottom:80px}
+  @media(max-width:760px){.doctors-grid{grid-template-columns:1fr}}
+  .doctor-card{display:flex;align-items:center;gap:32px;padding:40px;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);transition:all .4s cubic-bezier(0.16, 1, 0.3, 1)}
+  .doctor-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--ink)}
+  .doctor-avatar{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--sage));display:flex;align-items:center;justify-content:center;color:#fff;font-size:2rem;flex-shrink:0;font-family:'Cormorant Garamond',serif;box-shadow:0 12px 24px -10px var(--primary);overflow:hidden}
+  .doctor-avatar img{width:100%;height:100%;object-fit:cover}
+  .doctor-info h3{font-size:1.6rem;margin-bottom:8px;font-weight:600}
+  .doctor-info .spec{font-size:.85rem;color:var(--gold);font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+  .visiting-head{text-align:center;margin-bottom:46px}
+  .visiting-head h3{font-size:2.2rem;color:var(--ink);font-weight:600}
+  .visiting-head p{font-size:1.05rem;color:var(--ink-soft);margin-top:10px}
+  .visiting-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  @media(max-width:880px){.visiting-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.visiting-grid{grid-template-columns:1fr}}
+  .visiting-card{padding:30px;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line);text-align:center;transition:all .4s ease;box-shadow:var(--shadow)}
+  .visiting-card:hover{border-color:var(--ink);transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+  .visiting-card h4{font-size:1.35rem;font-weight:600;margin-bottom:8px;color:var(--ink)}
+  .visiting-card small{font-size:.85rem;color:var(--muted);font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+
+  /* Services */
+  .services{background:var(--bg)}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+  @media(max-width:980px){.services-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:640px){.services-grid{grid-template-columns:1fr}}
+  .service{padding:46px 40px;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);transition:all .5s cubic-bezier(0.16, 1, 0.3, 1);position:relative;overflow:hidden;box-shadow:var(--shadow)}
+  .service:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover);border-color:var(--ink)}
+  .svc-icon{width:68px;height:68px;border-radius:50%;background:var(--bg-2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-bottom:32px;color:var(--primary);transition:all .5s ease}
+  .service:hover .svc-icon{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+  .service h3{margin-bottom:14px;font-size:1.5rem;font-weight:600;color:var(--ink)}
+  .service p{font-size:1rem;line-height:1.65;color:var(--ink-soft)}
+
+  /* Facilities */
+  .facilities{background:var(--cream);color:var(--ink)}
+  .fac-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+  @media(max-width:980px){.fac-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.fac-grid{grid-template-columns:1fr}}
+  .fac{padding:40px 34px;border:1px solid var(--line);border-radius:var(--radius);transition:all .4s ease;background:var(--bg);box-shadow:var(--shadow)}
+  .fac:hover{background:var(--cream);transform:translateY(-6px);border-color:var(--ink);box-shadow:var(--shadow-hover)}
+  .fac-icon{width:56px;height:56px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;color:var(--ink);margin-bottom:24px}
+  .fac h3{font-size:1.35rem;margin-bottom:12px;font-weight:600;color:var(--ink)}
+  .fac p{font-size:.95rem;color:var(--ink-soft);line-height:1.6}
+
+  /* Parents corner */
+  .parents{background:var(--bg-2)}
+  .parents-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:70px}
+  @media(max-width:880px){.parents-grid{grid-template-columns:1fr}}
+  .tip{padding:46px 40px;background:var(--cream);border-radius:var(--radius);border-top:4px solid var(--blush);box-shadow:var(--shadow)}
+  .tip:nth-child(2){border-top-color:var(--sage)}
+  .tip:nth-child(3){border-top-color:var(--gold)}
+  .tip .num{font-family:'Cormorant Garamond',serif;font-size:3.8rem;color:var(--primary);line-height:1;font-style:italic;font-weight:500}
+  .tip h3{margin:22px 0 16px;font-size:1.6rem;font-weight:600;color:var(--ink)}
+  .tip p{font-size:1rem;color:var(--ink-soft);line-height:1.65}
+
+  /* Resources */
+  .resources-tabs{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px;justify-content:center}
+  .tab-btn{padding:14px 30px;border-radius:999px;border:1px solid var(--line);background:var(--cream);font-size:.85rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .3s ease;font-family:'Inter',sans-serif;color:var(--ink-soft);box-shadow:var(--shadow)}
+  .tab-btn.active,.tab-btn:hover{background:var(--ink);color:var(--cream);border-color:var(--ink);box-shadow:var(--shadow-hover)}
+  .tab-content{display:none;animation:fadeIn .5s ease}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .tab-content.active{display:block}
+  .resource-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  @media(max-width:640px){.resource-grid{grid-template-columns:1fr}}
+  .resource-link{display:flex;align-items:center;gap:18px;padding:24px 28px;background:var(--cream);border-radius:14px;border:1px solid var(--line);transition:all .3s ease;color:var(--ink);font-size:.98rem;font-weight:500;box-shadow:var(--shadow)}
+  .resource-link:hover{border-color:var(--ink);color:var(--ink);transform:translateX(6px);box-shadow:var(--shadow-hover)}
+  .resource-link svg{flex-shrink:0;color:var(--primary)}
+  .vacc-info{background:var(--cream);border-radius:var(--radius);padding:52px 60px;border:1px solid var(--line);margin-top:46px;box-shadow:var(--shadow)}
+  .vacc-info h4{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:600;margin-bottom:18px;color:var(--primary)}
+  .vacc-info p{font-size:1.05rem;line-height:1.8;color:var(--ink-soft)}
+
+  /* Visit / Contact */
+  .visit{background:var(--bg)}
+  .visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start}
+  @media(max-width:980px){.visit-grid{grid-template-columns:1fr}}
+  .visit-card{padding:64px;background:var(--cream);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+  .visit-row{display:flex;gap:28px;padding:32px 0;border-bottom:1px solid var(--line)}
+  .visit-row:last-child{border:none;padding-bottom:0}
+  .visit-row:first-child{padding-top:0}
+  .visit-row .ic{width:52px;height:52px;border-radius:50%;background:var(--bg-2);display:flex;align-items:center;justify-content:center;color:var(--primary);flex-shrink:0;border:1px solid var(--line)}
+  .visit-row b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.4rem;display:block;margin-bottom:8px;color:var(--ink)}
+  .visit-row small{font-size:.98rem;color:var(--ink-soft);line-height:1.65;display:block}
+  .visit-row a{color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-color:transparent;transition:text-decoration-color .3s ease}
+  .visit-row a:hover{color:var(--primary);text-decoration-color:var(--primary)}
+  .map-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);height:100%;min-height:600px;border:1px solid var(--line)}
+  .map-wrap iframe{width:100%;height:100%;border:0;display:block;min-height:600px}
+
+  /* Footer */
+  footer{background:var(--bg);color:var(--ink-soft);padding:110px 0 40px;border-top:1px solid var(--line)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:70px;padding-bottom:80px;border-bottom:1px solid var(--line)}
+  @media(max-width:880px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
+  footer h4{color:var(--ink);font-size:1.35rem;font-weight:600;margin-bottom:30px;font-family:'Cormorant Garamond',serif}
+  footer .brand-name{color:var(--ink)}
+  footer .brand-sub{color:var(--muted)}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:16px}
+  footer ul a{font-size:.98rem;font-weight:500;color:var(--ink-soft);transition:color .3s ease}
+  footer ul a:hover{color:var(--primary)}
+  footer p{font-size:.98rem;color:var(--ink-soft);margin-top:26px;line-height:1.7}
+  .socials{display:flex;gap:16px;margin-top:34px}
+  .socials a{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all .3s ease;color:var(--ink);background:var(--cream)}
+  .socials a:hover{background:var(--ink);border-color:var(--ink);color:var(--cream);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+  .copy{padding-top:40px;display:flex;justify-content:space-between;font-size:.88rem;font-weight:500;color:var(--muted);flex-wrap:wrap;gap:12px}
+
+  /* Reveal animation */
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1)}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="inner">
+    <span><span class="dot"></span> Emergency care available 24 hours</span>
+    <span class="iso-badge">✦ ISO 9001:2015 Certified</span>
+    <span>Vesu, Surat  ·  +91 75670 30667  ·  ankoorchildren@gmail.com</span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <img src="Logo.png" alt="Ankoor Hospital" class="brand-logo" />
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#services">Treatment</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#parents">Parents</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a href="#visit" class="nav-cta">Plan a Visit</a>
+    <button class="menu-btn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <div class="eyebrow">Caring for little lives since 2014</div>
+      <h1>A gentle hand <br/>for your child's <em>tender years.</em></h1>
+      <p class="lead">ISO 9001:2015 certified paediatric multispeciality hospital in Vesu, Surat — led by Dr. Mukesh Jain and a team dedicated to your child's whole health, from the first breath to the teenage years.</p>
+      <div class="hero-ctas">
+        <a href="#visit" class="btn btn-primary">Book a Consultation <span class="arrow">→</span></a>
+        <a href="#services" class="btn btn-ghost">Our Treatments</a>
+      </div>
+      <div class="hero-meta">
+        <div><span>15+</span><small>Bedded Hospital</small></div>
+        <div><span>24×7</span><small>Emergency Care</small></div>
+        <div><span>ISO</span><small>9001:2015 Certified</small></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-img main">
+        <img src="Hospital_Pic-1.webp" alt="Ankoor Hospital entrance, Vesu, Surat"/>
+      </div>
+      <div class="hero-badge">
+        <div class="dot"></div>
+        <div>
+          <small>Open Today</small>
+          <b>9:30 am — 9:00 pm</b>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>General Paediatrics</span><span>Neonatal Intensive Care</span><span>Vaccination</span><span>Paediatric Surgery</span><span>Dental Care</span><span>Child Guidance</span><span>Adolescent Health</span><span>Skin & ENT</span>
+    <span>General Paediatrics</span><span>Neonatal Intensive Care</span><span>Vaccination</span><span>Paediatric Surgery</span><span>Dental Care</span><span>Child Guidance</span><span>Adolescent Health</span><span>Skin & ENT</span>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-img reveal">
+      <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=1000&q=80" alt="Doctor examining a child gently"/>
+      <div class="about-quote">"Quality care, within reach — delivered with the patience a child deserves."</div>
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Our Story</div>
+      <h2>A hospital built around the <em>quiet courage of children.</em></h2>
+      <p style="margin-top:1.2rem">Ankoor Hospital began with a simple promise: that families in Vesu, Surat would never have to travel far for thoughtful paediatric care. What started as a specialty clinic has grown into a 15-bedded multispeciality hospital — equipped with modern diagnostics, a Level II NICU, paediatric surgery, dental services and round-the-clock emergency support.</p>
+      <p style="margin-top:1rem">Led by <strong>Dr. Mukesh Jain</strong> (Child Specialist & Neonatologist) and <strong>Dr. Shalu Jain</strong> (Dental Surgeon), and certified to ISO 9001:2015 — every corner of the hospital is shaped by a single intention: that every child who walks in feels safe, and every parent feels heard.</p>
+      <div class="about-values">
+        <div class="value"><b>Family-Centred</b><small>Parents are partners in every step of a child's care.</small></div>
+        <div class="value"><b>ISO Certified</b><small>ISO 9001:2015 — quality you can count on.</small></div>
+        <div class="value"><b>Always Present</b><small>Trained staff and consultants available 24×7.</small></div>
+        <div class="value"><b>Personalised</b><small>Each child is met with patience, never haste.</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="doctors" id="doctors">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center">Our Team</div>
+      <h2>Expert doctors, <em style="font-style:italic;color:var(--primary)">a compassionate approach.</em></h2>
+      <p>Our core consultants are supported by a team of visiting super-specialists — so your child always has access to the right expertise.</p>
+    </div>
+
+    <div class="doctors-grid">
+      <div class="doctor-card reveal">
+        <div class="doctor-avatar"><img src="Dr_Mukesh.png" alt="Dr. Mukesh Jain"/></div>
+        <div class="doctor-info">
+          <h3>Dr. Mukesh Jain</h3>
+          <div class="spec">Child Specialist & Neonatologist</div>
+          <p style="font-size:.95rem;margin-top:8px">Core consultant and founder — specialising in neonatal intensive care, paediatric medicine and child health from newborn through adolescence.</p>
+        </div>
+      </div>
+      <div class="doctor-card reveal">
+        <div class="doctor-avatar" style="background:linear-gradient(135deg,#c47b7b,#e8a89e)">SJ</div>
+        <div class="doctor-info">
+          <h3>Dr. Shalu Jain</h3>
+          <div class="spec">Dental Surgeon</div>
+          <p style="font-size:.95rem;margin-top:8px">Leading the dental department with expertise in conservative dentistry, root canal, crown & bridge, and paediatric dental care.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="visiting-head reveal">
+      <h3>Visiting Super Specialists</h3>
+      <p>Available on scheduled days for advanced consultations</p>
+    </div>
+    <div class="visiting-grid">
+      <div class="visiting-card reveal">
+        <h4>Dr. Aroon Trivedi</h4>
+        <small>Pediatric Surgeon</small>
+      </div>
+      <div class="visiting-card reveal">
+        <h4>Dr. Rajesh Jain</h4>
+        <small>Pediatric Skin Specialist</small>
+      </div>
+      <div class="visiting-card reveal">
+        <h4>Dr. Ashutosh Shah</h4>
+        <small>Plastic & Cosmetic Surgeon</small>
+      </div>
+      <div class="visiting-card reveal">
+        <h4>Dr. Darshan Modi</h4>
+        <small>Pediatric Dentist</small>
+      </div>
+      <div class="visiting-card reveal">
+        <h4>Dr. Mohit Maheswari</h4>
+        <small>Orthodontist</small>
+      </div>
+      <div class="visiting-card reveal">
+        <h4>Dr. Puneet Gupta</h4>
+        <small>Oral Surgeon</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center">Treatment & Services</div>
+      <h2>Specialised, gentle medicine <br/><em style="font-style:italic;color:var(--primary)">for every chapter of childhood.</em></h2>
+      <p>From the first breath to the teenage years — our consultants care for children across the full arc of growing up.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service reveal">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4zM5 22v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/></svg></div>
+        <h3>General Paediatrics</h3>
+        <p>Routine wellness, fevers, growth tracking and the everyday questions of childhood — answered with patience.</p>
+      </div>
+      <div class="service reveal">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
+        <h3>Level II NICU</h3>
+        <p>A neonatal intensive care unit specializing in the care of ill or premature newborn infants under the guidance of specialised trained doctors and staff. Facilities include equipment for resuscitation, maintenance of a thermoneutral environment, syringe pumps, multipara monitors, central oxygen, phototherapy, and exchange blood transfusion.</p>
+      </div>
+      <div class="service reveal">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>PICU with Multipara Monitor</h3>
+        <p>In our Pediatric Intensive Care Unit (PICU), critically ill children and life-threatening complications are managed by specially trained doctors and staff with the help of complex technology, equipment, and advanced patient monitoring systems with 24-hour emergency support.</p>
+      </div>
+      <div class="service reveal">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/></svg></div>
+        <h3>Vaccination Centre</h3>
+        <p>Vaccination is one of the best ways parents can protect infants, children, and teens from 16 potentially harmful diseases. All the latest and world-class vaccines are available all the time in our hospital at the most affordable rates, with proper counselling tailored to the needs of your child.</p>
+      </div>
+      <div class="service reveal">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3v6a6 6 0 0 0 12 0V3M9 21v-5a3 3 0 0 1 6 0v5"/></svg></div>
+        <h3>Pediatric Surgery</h3>
+        <p>Our Pediatric Surgeon takes care of children from the newborn period through their teenage years. Children are not small adults; pediatric surgeons are specially trained to operate anywhere from the neck to pelvic region using child-specific equipment. We provide advanced expertise and treat surgical disorders in a comfortable way with personal attention.</p>
+      </div>
+      <div class="service reveal">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c3 0 5 2 5 5 0 5-2 13-5 13s-5-8-5-13c0-3 2-5 5-5z"/></svg></div>
+        <h3>Dental Services</h3>
+        <p>Managed by a highly experienced dental surgeon. We handle aesthetic crowns, bridges, single-sitting root canal treatment, sensitive tooth care, wisdom tooth extraction, non-surgical treatment of pyorrhea, and pediatric dentistry. We focus on early detection, preventative home care programs, caries risk assessment, and diet counseling.</p>
+      </div>
+      <div class="service reveal">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h18M12 3v18"/></svg></div>
+        <h3>Child Guidance Clinic</h3>
+        <p>A space for behavioural, developmental and adolescent concerns — held with care and confidentiality to guide parents and children alike.</p>
+      </div>
+      <div class="service reveal">
+        <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+        <h3>Skin, ENT, Plastic & Cosmetic Surgery</h3>
+        <p>Other super-speciality services covering Skin, ENT, Plastic & Cosmetic Surgeons, Oral Surgeons, Endodontists, Orthodontists & Pediatric Dentists are available as per the specific needs of our esteemed patients.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="facilities" id="facilities">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center">The Hospital</div>
+      <h2>Quiet rooms. Modern equipment.<br/><em style="font-style:italic;color:var(--gold)">A space designed for small visitors.</em></h2>
+      <p>Every facility has been considered with a child's comfort in mind — softer lighting, calmer corners, and the equipment a modern certified hospital should hold.</p>
+    </div>
+    <div class="fac-grid">
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>15 Beded Paediatric Hospital</h3>
+        <p>With all modern amenities across private and semi-private rooms — all designed for the comfort of children and families.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <h3>Well Equipped Operation Theatre</h3>
+        <p>A dedicated operation theatre for paediatric and dental procedures, fully equipped with child-specific instruments and modern technology.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>Level II NICU</h3>
+        <p>Specialised neonatal unit with multipara monitors, phototherapy, syringe pumps, and exchange transfusion capability.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <h3>PICU with Multi-para Monitors</h3>
+        <p>Multipara monitoring for critically ill children, managed by specially trained doctors round the clock.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></div>
+        <h3>Vaccination Centre</h3>
+        <p>All world-class vaccines at affordable rates, with comprehensive counselling aligned to international immunisation schedules.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg></div>
+        <h3>24x7 Laboratory Collection</h3>
+        <p>An in-house collection centre for routine and specialised tests — ensuring rapid diagnostics without the extra journey.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h18v6H3zM3 15h18v6H3zM12 9v6"/></svg></div>
+        <h3>In house 24x7 Medical Store</h3>
+        <p>Essential medicines are available round the clock within the hospital premises to support you in any emergency.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>
+        <h3>Mediclaim Facility</h3>
+        <p>We provide cashless and reimbursement assistance with most insurers — we handle the paperwork so you can focus on your child.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="18" r="3"/><circle cx="9" cy="6" r="3"/><circle cx="20" cy="12" r="3"/><line x1="12" y1="6" x2="20" y2="12"/><line x1="20" y1="12" x2="12" y2="18"/></svg></div>
+        <h3>Play Area for Childrens</h3>
+        <p>A dedicated and cheerful play area for children — because recovery is always faster when little ones feel at home.</p>
+      </div>
+      <div class="fac reveal">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>24x7 Peadiatric Doctor</h3>
+        <p>A paediatric doctor is available round the clock for patient care — parents are never without expert guidance in a critical moment.</p>
+      </div>
+      <div class="fac reveal" style="grid-column:span 2">
+        <div class="fac-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>ISO 9001:2015 Certified</h3>
+        <p>Quality management certified — our systems, processes, and care delivery are held to international standards. This certification covers everything from clinical protocols to patient experience, ensuring consistent, safe, quality care for every family we serve.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="parents" id="parents">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center">Parents' Corner</div>
+      <h2>Resources for the <em style="font-style:italic;color:var(--primary)">journey of raising a child.</em></h2>
+      <p>Guides, growth charts, vaccination information and health resources — from our consultants to you.</p>
+    </div>
+
+    <div class="parents-grid">
+      <div class="tip reveal">
+        <div class="num">i.</div>
+        <h3>Before You Visit</h3>
+        <p>Carry your child's vaccination record, previous prescriptions, and a familiar comfort object. Familiar things help small visitors feel at ease.</p>
+      </div>
+      <div class="tip reveal">
+        <div class="num">ii.</div>
+        <h3>During the Visit</h3>
+        <p>Speak openly with your consultant. No concern is too small — sleep, feeding, behaviour and growth are all part of a child's wellness.</p>
+      </div>
+      <div class="tip reveal">
+        <div class="num">iii.</div>
+        <h3>At Home, After</h3>
+        <p>Follow the schedule shared with you, and reach the hospital if symptoms change. We are available around the clock for guidance.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:100px" class="reveal">
+      <div style="text-align:center;margin-bottom:60px">
+        <div class="eyebrow" style="justify-content:center">Downloadable Resources</div>
+        <h3 style="font-size:2.4rem">Free guides from our consultants</h3>
+      </div>
+      <div class="resources-tabs">
+        <button class="tab-btn active" onclick="showTab('vaccination')">Vaccination</button>
+        <button class="tab-btn" onclick="showTab('growth')">Growth & Development</button>
+        <button class="tab-btn" onclick="showTab('charts')">Growth Charts</button>
+        <button class="tab-btn" onclick="showTab('health')">Health Issues</button>
+        <button class="tab-btn" onclick="showTab('other')">Other Resources</button>
+      </div>
+
+      <div id="tab-vaccination" class="tab-content active">
+        <div class="vacc-info">
+          <h4>Why Vaccination Matters</h4>
+          <p>The world has eradicated smallpox by vaccination & we in India are on the verge of polio eradication only by vaccinations. Still, some parents remain unconvinced about the importance of immunizations. Depending on the study being cited, childhood vaccines are 85% to 98% effective. That's a remarkable track record, particularly when you take into account the serious nature of many of these life-threatening infections.</p>
+          <p style="margin-top:18px">When you have an opportunity to give your child up to a 98% chance of avoiding a disease like chickenpox that can lead to dehydration or pneumonia, or a serious illness like whooping cough that can cause seizures, brain disease, and death, that's a convincing reason to vaccinate. Each year, lakhs of children become seriously ill with diseases that could have been prevented with proper immunizations.</p>
+          
+          <h4 style="margin-top:40px; font-size:1.4rem;">Immunization Schedule</h4>
+          <p>The recommended schedule of immunizations has been researched and documented to be the most effective and safe way to protect children. The vaccines are carefully timed to provide protection when children are most vulnerable, and when the vaccines will produce the strongest response from the child's immune system. Babies are hospitalized and die more often from some diseases, so it is important to vaccinate them as soon as it is safe.</p>
+
+          <h4 style="margin-top:40px; font-size:1.4rem;">Is It Safe To Give Multiple Vaccines At A Time?</h4>
+          <p>Infants and children are exposed to many germs every day just by playing, eating, and breathing. Their immune systems fight those germs, also called antigens, to keep the body healthy. The amount of antigens that children fight every day (2,000-6,000) is much more than the antigens in any combination of vaccines on the current schedule (150 for the whole schedule). So children's immune systems are not overwhelmed by vaccines.</p>
+
+          <h4 style="margin-top:40px; font-size:1.4rem;">Safety Of Vaccine</h4>
+          <p>Before a vaccine is ever approved and licensed, it goes through years of testing for safety and effectiveness. Neither the Indian Academy of Pediatrics nor government agencies would recommend a vaccine that had not passed the tests for safety and effectiveness. Of course, no vaccine or medicine is perfect. Most reactions are mild and short-lived (few hours) and there are no lasting effects. The safety of vaccines is always being monitored.</p>
+        </div>
+        <div class="resource-grid" style="margin-top:28px">
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/vaccine_types.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Vaccine Types Guide (PDF)
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/other/immunization_timetable.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Immunization Timetable (PDF)
+          </a>
+        </div>
+      </div>
+
+      <div id="tab-growth" class="tab-content">
+        <div class="resource-grid">
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/growth/3months.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Birth – 3 Months
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/growth/4to7month.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            4 – 7 Months
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/growth/8to12month.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            8 – 12 Months
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/growth/toddlers.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Toddlers (1–3 Years)
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/growth/preschool.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Preschool
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/growth/gradschool.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Grade School
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/growth/teens.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Teens
+          </a>
+        </div>
+      </div>
+
+      <div id="tab-charts" class="tab-content">
+        <div class="resource-grid">
+          <a class="resource-link" href="http://iapindia.org/files/growthchart/IAP Boys BMI Chart 5-18 years.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            IAP Boys BMI Chart (5–18 Years)
+          </a>
+          <a class="resource-link" href="http://iapindia.org/files/growthchart/IAP Boys Height & Weight chart 5-18 years.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            IAP Boys Height & Weight (5–18 Years)
+          </a>
+          <a class="resource-link" href="http://iapindia.org/files/growthchart/IAP Girls BMI Chart 5-18 years.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            IAP Girls BMI Chart (5–18 Years)
+          </a>
+          <a class="resource-link" href="http://iapindia.org/files/growthchart/IAP Girls Height & Weight chart 5-18 years.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            IAP Girls Height & Weight (5–18 Years)
+          </a>
+          <a class="resource-link" href="http://iapindia.org/files/growthchart/WHO boys Height Weight Head Chart 0-5 years.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            WHO Boys Height/Weight/Head (0–5 Years)
+          </a>
+          <a class="resource-link" href="http://iapindia.org/files/growthchart/WHO Girls Height Weight Head Chart 0-5 years.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            WHO Girls Height/Weight/Head (0–5 Years)
+          </a>
+          <a class="resource-link" href="#" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            WHO Boys Weight for Height-Length Chart
+          </a>
+          <a class="resource-link" href="#" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            WHO Girls Weight for Height-Length Chart
+          </a>
+          <a class="resource-link" href="#" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Boys 0-18 IAP and WHO Combined Charts (JPG)
+          </a>
+          <a class="resource-link" href="#" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Girls 0-18 IAP and WHO Combined Charts (JPG)
+          </a>
+        </div>
+      </div>
+
+      <div id="tab-health" class="tab-content">
+        <div class="resource-grid">
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/issue1.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Jaundice in Newborns
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/issue2.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Cough & Colds: Medicines or Home Remedies?
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/issue3.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Fever
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/issue4.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Febrile Seizures
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/issue5.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            GERD / Reflux
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/issue6.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Flat Feet
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/issue7.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Starting Food for Children
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/common_health_issue.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Common Health Issues in Newborns
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/healthissue/behaviour_problem.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Behaviour Problems in Children
+          </a>
+        </div>
+      </div>
+
+      <div id="tab-other" class="tab-content">
+        <div class="resource-grid">
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/other/good_parenting_guidelines.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Good Parenting Guidelines
+          </a>
+          <a class="resource-link" href="http://www.cdc.gov/asthma/pdfs/asthma_brochure.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Asthma — Know More About It (CDC)
+          </a>
+          <a class="resource-link" href="https://www.ankoorhospital.com/resources/other/age_specific_toys.pdf" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Age-Specific Toys in Children
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center">Visit Us</div>
+      <h2>Find us in <em style="font-style:italic;color:var(--primary)">Vesu, Surat.</em></h2>
+      <p>For appointments, emergencies or simply a question — reach out at any hour.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card reveal">
+        <div class="visit-row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div>
+            <b>Address</b>
+            <small>4th Floor, Someshwar Square, Vesu,<br/>Surat — 395007, Gujarat, India</small>
+          </div>
+        </div>
+        <div class="visit-row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div>
+            <b>Phone</b>
+            <small><a href="tel:+912612215667">+91 26122 15667</a>  ·  <a href="tel:+917567030667">+91 75670 30667</a></small>
+          </div>
+        </div>
+        <div class="visit-row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div>
+            <b>Email</b>
+            <small><a href="mailto:ankoorchildren@gmail.com">ankoorchildren@gmail.com</a></small>
+          </div>
+        </div>
+        <div class="visit-row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div>
+            <b>Consulting Hours</b>
+            <small>Mon — Sat   9:30 am — 9:00 pm<br/>Sunday   11:00 am — 1:00 pm<br/><span style="color:var(--primary);font-weight:600;margin-top:8px;display:block">Emergency · 24 Hours · Doctor always present</span></small>
+          </div>
+        </div>
+        <div class="visit-row">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+          <div>
+            <b>Follow</b>
+            <small><a href="https://www.instagram.com/ankoorchildren/" target="_blank" rel="noopener">@ankoorchildren</a> on Instagram</small>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Ankoor+Hospital+Vesu+Surat&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <div class="brand" style="margin-bottom:24px">
+        <img src="Logo.png" alt="Ankoor Hospital" class="brand-logo" />
+      </div>
+      <p>An ISO 9001:2015 certified, family-centred paediatric hospital in Vesu, Surat — led by Dr. Mukesh Jain & Dr. Shalu Jain, caring for the smallest patients with patience and modern medicine.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/ankoorchildcare/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/ankoorchildren/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://maps.app.goo.gl/n6so4wvcGtdPGxHz5" target="_blank" rel="noopener" aria-label="Google Maps"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+        <a href="mailto:ankoorchildren@gmail.com" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#doctors">Our Doctors</a></li>
+        <li><a href="#services">Treatment</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#parents">Parents' Corner</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Care</h4>
+      <ul>
+        <li><a href="#services">General Paediatrics</a></li>
+        <li><a href="#services">NICU & PICU</a></li>
+        <li><a href="#services">Vaccination Centre</a></li>
+        <li><a href="#services">Paediatric Surgery</a></li>
+        <li><a href="#services">Dental Services</a></li>
+        <li><a href="#services">Child Guidance Clinic</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      <ul>
+        <li>4th Floor, Someshwar Square,<br/>Vesu, Surat — 395007</li>
+        <li><a href="tel:+917567030667">+91 75670 30667</a></li>
+        <li><a href="mailto:ankoorchildren@gmail.com">ankoorchildren@gmail.com</a></li>
+        <li style="color:var(--muted);font-size:.9rem;font-weight:500;margin-top:10px">Mon–Sat: 9:30 am – 9:00 pm<br/>Sun: 11:00 am – 1:00 pm<br/>Emergency: 24×7</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copy">
+    <span>© <span id="yr"></span> Ankoor Hospital. All rights reserved. ISO 9001:2015 Certified.</span>
+    <span>Crafted with care for the children of Surat.</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Tab functionality
+  function showTab(id) {
+    document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+</body>
+</html>
